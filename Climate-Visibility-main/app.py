@@ -7,7 +7,6 @@ from src.pipeline.training_pipeline import TraininingPipeline
 from src.pipeline.prediction_pipeline import PredictionPipeline
 
 import utils.transport
-import utils.session
 app = Flask(__name__)
 
 @app.route("/")
